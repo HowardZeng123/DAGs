@@ -1,0 +1,410 @@
+[2025-08-26T14:05:55.189+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:05:55.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T14:05:55.193+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:05:55.193+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:05:55.213+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:05:55.307+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:05:55.306+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T14:05:55.371+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:05:55.370+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-26 00:00:00+00:00, run_after=2025-08-27 00:00:00+00:00
+[2025-08-26T14:05:55.410+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.230 seconds
+[2025-08-26T14:06:25.527+0000] {processor.py:161} INFO - Started process (PID=217) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:25.530+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T14:06:25.532+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:25.531+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:25.538+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:25.646+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:25.645+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T14:06:25.659+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:25.658+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-26 00:00:00+00:00, run_after=2025-08-27 00:00:00+00:00
+[2025-08-26T14:06:25.673+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.150 seconds
+[2025-08-26T14:06:55.755+0000] {processor.py:161} INFO - Started process (PID=238) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:55.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T14:06:55.758+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:55.758+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:55.767+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:06:55.788+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:55.787+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T14:06:55.802+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:06:55.802+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-26 00:00:00+00:00, run_after=2025-08-27 00:00:00+00:00
+[2025-08-26T14:06:55.818+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.069 seconds
+[2025-08-26T14:07:26.775+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:07:26.777+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T14:07:26.779+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:07:26.778+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:07:26.790+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T14:07:26.818+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:07:26.817+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T14:07:26.834+0000] {logging_mixin.py:188} INFO - [2025-08-26T14:07:26.834+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-26 00:00:00+00:00, run_after=2025-08-27 00:00:00+00:00
+[2025-08-26T14:07:26.853+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.082 seconds
+[2025-08-26T15:10:15.619+0000] {processor.py:161} INFO - Started process (PID=189) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:15.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:10:15.621+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.621+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:15.631+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:15.803+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.802+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:dag_with_taskflow_API1
+[2025-08-26T15:10:15.811+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.811+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:dag_with_taskflow_API1
+[2025-08-26T15:10:15.817+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.817+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:dag_with_taskflow_API1
+[2025-08-26T15:10:15.817+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.817+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:10:15.825+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.825+0000] {dag.py:3111} INFO - Creating ORM DAG for dag_with_taskflow_API1
+[2025-08-26T15:10:15.832+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:15.832+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:10:15.846+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.232 seconds
+[2025-08-26T15:10:46.138+0000] {processor.py:161} INFO - Started process (PID=210) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:46.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:10:46.141+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:46.141+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:46.154+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:10:46.186+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:46.186+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:10:46.206+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:10:46.206+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:10:46.226+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.095 seconds
+[2025-08-26T15:11:16.541+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:16.543+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:11:16.547+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:16.546+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:16.575+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:16.640+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:16.639+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:11:16.695+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:16.695+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:11:16.743+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.215 seconds
+[2025-08-26T15:11:47.102+0000] {processor.py:161} INFO - Started process (PID=253) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:47.104+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:11:47.107+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:47.106+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:47.125+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:11:47.184+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:47.183+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:11:47.253+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:11:47.253+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:11:47.341+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.247 seconds
+[2025-08-26T15:12:17.645+0000] {processor.py:161} INFO - Started process (PID=274) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:17.646+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:12:17.647+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:17.647+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:17.658+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:17.687+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:17.687+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:12:17.707+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:17.707+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:12:17.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.089 seconds
+[2025-08-26T15:12:48.278+0000] {processor.py:161} INFO - Started process (PID=295) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:48.280+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:12:48.283+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:48.282+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:48.294+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:12:48.337+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:48.336+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:12:48.367+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:12:48.367+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:12:48.393+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.121 seconds
+[2025-08-26T15:13:18.709+0000] {processor.py:161} INFO - Started process (PID=316) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:18.710+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:13:18.713+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:18.712+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:18.722+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:18.749+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:18.749+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:13:18.767+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:18.767+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:13:18.785+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.082 seconds
+[2025-08-26T15:13:49.201+0000] {processor.py:161} INFO - Started process (PID=337) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:49.203+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:13:49.206+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:49.206+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:49.223+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:13:49.269+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:49.268+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:13:49.301+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:13:49.301+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:13:49.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.137 seconds
+[2025-08-26T15:14:20.048+0000] {processor.py:161} INFO - Started process (PID=358) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:20.049+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:14:20.051+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:20.051+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:20.059+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:20.083+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:20.083+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:14:20.100+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:20.100+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:14:20.116+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.073 seconds
+[2025-08-26T15:14:50.312+0000] {processor.py:161} INFO - Started process (PID=379) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:50.313+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:14:50.314+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:50.314+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:50.322+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:14:50.347+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:50.347+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:14:50.363+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:14:50.363+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:14:50.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.072 seconds
+[2025-08-26T15:15:20.469+0000] {processor.py:161} INFO - Started process (PID=400) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:20.471+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:15:20.472+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:20.472+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:20.483+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:20.510+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:20.510+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:15:20.528+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:20.528+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:15:20.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.083 seconds
+[2025-08-26T15:15:50.948+0000] {processor.py:161} INFO - Started process (PID=421) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:50.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:15:50.951+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:50.951+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:50.963+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:15:50.998+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:50.998+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:15:51.022+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:15:51.022+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:15:51.041+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.098 seconds
+[2025-08-26T15:16:21.899+0000] {processor.py:161} INFO - Started process (PID=442) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:21.900+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:16:21.903+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:21.902+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:21.915+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:21.951+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:21.951+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:16:21.975+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:21.975+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:16:21.997+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.106 seconds
+[2025-08-26T15:16:52.673+0000] {processor.py:161} INFO - Started process (PID=463) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:52.674+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:16:52.676+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:52.676+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:52.687+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:16:52.718+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:52.718+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:16:52.743+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:16:52.742+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:16:52.765+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.097 seconds
+[2025-08-26T15:17:23.275+0000] {processor.py:161} INFO - Started process (PID=484) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:23.276+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:17:23.278+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:23.277+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:23.285+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:23.306+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:23.305+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:17:23.320+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:23.320+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:17:23.334+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.063 seconds
+[2025-08-26T15:17:53.766+0000] {processor.py:161} INFO - Started process (PID=505) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:53.768+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:17:53.770+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:53.770+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:53.781+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:17:53.812+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:53.812+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:17:53.835+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:17:53.834+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:17:53.854+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.094 seconds
+[2025-08-26T15:18:24.331+0000] {processor.py:161} INFO - Started process (PID=526) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:24.332+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:18:24.335+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:24.334+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:24.349+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:24.388+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:24.388+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:18:24.414+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:24.414+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:18:24.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.111 seconds
+[2025-08-26T15:18:54.904+0000] {processor.py:161} INFO - Started process (PID=547) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:54.906+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:18:54.908+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:54.908+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:54.922+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:18:54.956+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:54.956+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:18:54.979+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:18:54.979+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:18:55.000+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.104 seconds
+[2025-08-26T15:19:25.093+0000] {processor.py:161} INFO - Started process (PID=568) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:25.094+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:19:25.096+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:25.095+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:25.104+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:25.135+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:25.134+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:19:25.157+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:25.157+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:19:25.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.091 seconds
+[2025-08-26T15:19:55.707+0000] {processor.py:161} INFO - Started process (PID=589) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:55.708+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:19:55.710+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:55.709+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:55.718+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:19:55.741+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:55.741+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:19:55.756+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:19:55.756+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:19:55.772+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.069 seconds
+[2025-08-26T15:20:25.828+0000] {processor.py:161} INFO - Started process (PID=615) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:25.831+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:20:25.832+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:25.832+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:25.839+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:25.864+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:25.864+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:20:25.882+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:25.882+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:20:25.898+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.073 seconds
+[2025-08-26T15:20:56.416+0000] {processor.py:161} INFO - Started process (PID=641) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:56.417+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:20:56.419+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:56.419+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:56.427+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:20:56.453+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:56.453+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:20:56.468+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:20:56.468+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:20:56.484+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.073 seconds
+[2025-08-26T15:21:26.986+0000] {processor.py:161} INFO - Started process (PID=667) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:26.988+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:21:26.989+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:26.989+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:26.997+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:27.019+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:27.019+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:21:27.034+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:27.033+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:21:26.941+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.066 seconds
+[2025-08-26T15:21:57.293+0000] {processor.py:161} INFO - Started process (PID=687) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:57.295+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:21:57.296+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:57.296+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:57.302+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:21:57.322+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:57.322+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:21:57.341+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:21:57.341+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:21:57.359+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.070 seconds
+[2025-08-26T15:22:28.270+0000] {processor.py:161} INFO - Started process (PID=717) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:28.271+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:22:28.273+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:28.273+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:28.283+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:28.312+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:28.312+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:22:28.331+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:28.330+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:22:28.347+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.081 seconds
+[2025-08-26T15:22:58.813+0000] {processor.py:161} INFO - Started process (PID=743) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:58.815+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:22:58.817+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:58.817+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:58.825+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:22:58.851+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:58.851+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:22:58.872+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:22:58.871+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:22:58.889+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.082 seconds
+[2025-08-26T15:23:29.353+0000] {processor.py:161} INFO - Started process (PID=769) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:29.354+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:23:29.355+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:29.355+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:29.363+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:29.386+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:29.386+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:23:29.403+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:29.402+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:23:29.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.068 seconds
+[2025-08-26T15:23:59.835+0000] {processor.py:161} INFO - Started process (PID=795) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:59.836+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:23:59.838+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:59.838+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:59.849+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:23:59.879+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:59.879+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:23:59.899+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:23:59.899+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:23:59.920+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.091 seconds
+[2025-08-26T15:24:30.677+0000] {processor.py:161} INFO - Started process (PID=836) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:24:30.678+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:24:30.679+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:24:30.679+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:24:30.694+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:24:30.749+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:24:30.748+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:24:30.800+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:24:30.800+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:24:30.825+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.153 seconds
+[2025-08-26T15:25:01.487+0000] {processor.py:161} INFO - Started process (PID=862) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:01.488+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:25:01.490+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:01.490+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:01.498+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:01.525+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:01.525+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:25:01.544+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:01.544+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:25:01.562+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.080 seconds
+[2025-08-26T15:25:31.920+0000] {processor.py:161} INFO - Started process (PID=888) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:31.921+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:25:31.923+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:31.923+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:31.932+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:25:31.963+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:31.963+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:25:31.986+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:25:31.986+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:25:32.007+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.092 seconds
+[2025-08-26T15:26:02.269+0000] {processor.py:161} INFO - Started process (PID=914) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:02.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:26:02.274+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:02.274+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:02.282+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:02.307+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:02.306+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:26:02.325+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:02.325+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:26:02.346+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.080 seconds
+[2025-08-26T15:26:32.793+0000] {processor.py:161} INFO - Started process (PID=940) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:32.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:26:32.796+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:32.796+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:32.803+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:26:32.827+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:32.827+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:26:32.843+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:26:32.843+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:26:32.859+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.070 seconds
+[2025-08-26T15:27:03.656+0000] {processor.py:161} INFO - Started process (PID=966) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:03.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:27:03.660+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:03.659+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:03.670+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:03.701+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:03.701+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:27:03.724+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:03.724+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:27:03.743+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.091 seconds
+[2025-08-26T15:27:34.725+0000] {processor.py:161} INFO - Started process (PID=992) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:34.726+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:27:34.727+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:34.727+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:34.734+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:27:34.756+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:34.756+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:27:34.772+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:27:34.772+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:27:34.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.065 seconds
+[2025-08-26T15:28:05.517+0000] {processor.py:161} INFO - Started process (PID=1018) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:05.517+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:28:05.519+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:05.518+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:05.527+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:05.550+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:05.550+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:28:05.566+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:05.566+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:28:05.581+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.068 seconds
+[2025-08-26T15:28:35.886+0000] {processor.py:161} INFO - Started process (PID=1044) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:35.887+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:28:35.889+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:35.889+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:35.899+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:28:35.923+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:35.923+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:28:35.942+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:28:35.942+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:28:35.964+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.083 seconds
+[2025-08-26T15:29:06.457+0000] {processor.py:161} INFO - Started process (PID=1064) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:06.458+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:29:06.460+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:06.460+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:06.478+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:06.545+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:06.545+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:29:06.595+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:06.594+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:29:06.635+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.188 seconds
+[2025-08-26T15:29:37.133+0000] {processor.py:161} INFO - Started process (PID=1090) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:37.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:29:37.136+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:37.136+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:37.149+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:29:37.185+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:37.184+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:29:37.211+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:29:37.211+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:29:37.232+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.105 seconds
+[2025-08-26T15:30:07.350+0000] {processor.py:161} INFO - Started process (PID=1118) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:07.350+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:30:07.352+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:07.352+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:07.360+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:07.386+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:07.386+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:30:07.405+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:07.405+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:30:07.418+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.072 seconds
+[2025-08-26T15:30:37.512+0000] {processor.py:161} INFO - Started process (PID=1144) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:37.512+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:30:37.514+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:37.514+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:37.524+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:30:37.551+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:37.550+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:30:37.569+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:30:37.569+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:30:37.595+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.088 seconds
+[2025-08-26T15:31:07.652+0000] {processor.py:161} INFO - Started process (PID=1168) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:07.653+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:31:07.655+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:07.655+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:07.664+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:07.687+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:07.687+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:31:07.705+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:07.704+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:31:07.721+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.074 seconds
+[2025-08-26T15:31:38.283+0000] {processor.py:161} INFO - Started process (PID=1194) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:38.284+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:31:38.286+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:38.285+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:38.296+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:31:38.323+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:38.323+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:31:38.342+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:31:38.342+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:31:38.362+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.083 seconds
+[2025-08-26T15:32:09.220+0000] {processor.py:161} INFO - Started process (PID=1220) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:09.221+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:32:09.222+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:09.222+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:09.230+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:09.258+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:09.257+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:32:09.278+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:09.278+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:32:09.299+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.084 seconds
+[2025-08-26T15:32:39.518+0000] {processor.py:161} INFO - Started process (PID=1246) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:39.519+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:32:39.520+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:39.520+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:39.533+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:32:39.572+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:39.571+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:32:39.601+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:32:39.601+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:32:39.624+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.112 seconds
+[2025-08-26T15:33:09.891+0000] {processor.py:161} INFO - Started process (PID=1272) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:09.894+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:33:09.897+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:09.897+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:09.928+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:09.992+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:09.992+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:33:10.022+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:10.021+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:33:10.048+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.175 seconds
+[2025-08-26T15:33:40.921+0000] {processor.py:161} INFO - Started process (PID=1305) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:40.922+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:33:40.923+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:40.923+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:40.934+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:33:40.965+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:40.965+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:33:40.984+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:33:40.983+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:33:40.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.083 seconds
+[2025-08-26T15:34:11.658+0000] {processor.py:161} INFO - Started process (PID=1331) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:11.660+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:34:11.662+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:11.662+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:11.674+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:11.709+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:11.709+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:34:11.736+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:11.736+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:34:11.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.105 seconds
+[2025-08-26T15:34:41.984+0000] {processor.py:161} INFO - Started process (PID=1358) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:41.984+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:34:41.986+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:41.985+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:41.996+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:34:42.022+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:42.021+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:34:42.039+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:34:42.039+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:34:42.055+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.075 seconds
+[2025-08-26T15:35:12.381+0000] {processor.py:161} INFO - Started process (PID=1384) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:12.382+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:35:12.383+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:12.383+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:12.391+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:12.418+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:12.418+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:35:12.435+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:12.435+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:35:12.449+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.073 seconds
+[2025-08-26T15:35:42.828+0000] {processor.py:161} INFO - Started process (PID=1410) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:42.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:35:42.831+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:42.831+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:42.842+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:35:42.871+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:42.871+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:35:42.892+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:35:42.892+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:35:42.910+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.086 seconds
+[2025-08-26T15:36:13.070+0000] {processor.py:161} INFO - Started process (PID=1436) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:13.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:36:13.076+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:13.076+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:13.102+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:13.186+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:13.185+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:36:13.240+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:13.240+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:36:13.284+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.227 seconds
+[2025-08-26T15:36:44.190+0000] {processor.py:161} INFO - Started process (PID=1462) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:44.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:36:44.197+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:44.196+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:44.225+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:36:44.296+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:44.295+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:36:44.329+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:36:44.329+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:36:44.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.172 seconds
+[2025-08-26T15:37:14.734+0000] {processor.py:161} INFO - Started process (PID=1488) to work on /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:37:14.735+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_taskflow_API.py for tasks to queue
+[2025-08-26T15:37:14.736+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:37:14.736+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:37:14.745+0000] {processor.py:840} INFO - DAG(s) 'dag_with_taskflow_API1' retrieved from /opt/airflow/dags/dag_with_taskflow_API.py
+[2025-08-26T15:37:14.774+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:37:14.774+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-26T15:37:14.793+0000] {logging_mixin.py:188} INFO - [2025-08-26T15:37:14.793+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_taskflow_API1 to 2025-08-25 00:00:00+00:00, run_after=2025-08-26 00:00:00+00:00
+[2025-08-26T15:37:14.813+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_taskflow_API.py took 0.084 seconds

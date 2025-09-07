@@ -1,0 +1,385 @@
+[2025-09-07T13:24:37.672+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:24:37.673+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:24:37.677+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:24:37.676+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:24:37.696+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:24:37.977+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:24:37.977+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:24:38.012+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:24:38.011+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:24:38.043+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.381 seconds
+[2025-09-07T13:25:08.221+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:08.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:25:08.257+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:08.256+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:08.276+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:08.336+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:08.336+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:25:08.373+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:08.373+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:25:08.402+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.193 seconds
+[2025-09-07T13:25:38.583+0000] {processor.py:161} INFO - Started process (PID=300) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:38.589+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:25:38.603+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:38.602+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:38.627+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:25:38.704+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:38.703+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:25:38.753+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:25:38.752+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:25:38.845+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.275 seconds
+[2025-09-07T13:26:09.497+0000] {processor.py:161} INFO - Started process (PID=341) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:09.533+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:26:09.538+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:09.537+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:09.562+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:09.649+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:09.649+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:26:09.703+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:09.703+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:26:09.793+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.313 seconds
+[2025-09-07T13:26:40.022+0000] {processor.py:161} INFO - Started process (PID=382) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:40.061+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:26:40.064+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:40.064+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:40.084+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:26:40.144+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:40.143+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:26:40.182+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:26:40.182+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:26:40.265+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.253 seconds
+[2025-09-07T13:27:10.357+0000] {processor.py:161} INFO - Started process (PID=429) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:10.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:27:10.366+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:10.366+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:10.385+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:10.440+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:10.440+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:27:10.479+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:10.479+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:27:10.512+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.166 seconds
+[2025-09-07T13:27:40.757+0000] {processor.py:161} INFO - Started process (PID=470) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:40.796+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:27:40.799+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:40.799+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:40.818+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:27:40.877+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:40.877+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:27:40.917+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:27:40.917+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:27:40.998+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.251 seconds
+[2025-09-07T13:28:11.119+0000] {processor.py:161} INFO - Started process (PID=511) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:11.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:28:11.164+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:11.163+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:11.187+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:11.260+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:11.260+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:28:11.288+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:11.288+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:28:11.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.254 seconds
+[2025-09-07T13:28:42.152+0000] {processor.py:161} INFO - Started process (PID=552) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:42.171+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:28:42.177+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:42.176+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:42.199+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:28:42.266+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:42.265+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:28:42.308+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:28:42.308+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:28:42.344+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.205 seconds
+[2025-09-07T13:29:13.002+0000] {processor.py:161} INFO - Started process (PID=593) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:13.040+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:29:13.043+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:13.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:13.055+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:13.094+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:13.094+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:29:13.116+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:13.116+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:29:13.183+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.187 seconds
+[2025-09-07T13:29:43.873+0000] {processor.py:161} INFO - Started process (PID=634) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:43.875+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:29:43.879+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:43.878+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:43.902+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:29:43.967+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:43.967+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:29:44.011+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:29:44.010+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:29:44.081+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.227 seconds
+[2025-09-07T13:30:14.273+0000] {processor.py:161} INFO - Started process (PID=675) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:14.275+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:30:14.278+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:14.278+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:14.296+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:14.352+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:14.351+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:30:14.388+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:14.387+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:30:14.453+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.192 seconds
+[2025-09-07T13:30:44.776+0000] {processor.py:161} INFO - Started process (PID=716) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:44.809+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:30:44.812+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:44.812+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:44.830+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:30:44.879+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:44.879+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:30:44.912+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:30:44.911+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:30:44.983+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.217 seconds
+[2025-09-07T13:31:15.465+0000] {processor.py:161} INFO - Started process (PID=757) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:31:15.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:31:15.499+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:31:15.498+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:31:15.524+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:31:15.589+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:31:15.588+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:31:15.629+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:31:15.628+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:31:15.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.257 seconds
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      [2025-09-07T13:34:22.582+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:22.583+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:34:22.586+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:22.585+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:22.600+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:22.651+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:22.651+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:34:22.671+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:22.671+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:34:22.690+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.121 seconds
+[2025-09-07T13:34:56.331+0000] {processor.py:161} INFO - Started process (PID=229) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:56.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:34:56.375+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:56.374+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:56.384+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:34:56.421+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:56.420+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:34:56.447+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:34:56.447+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:34:56.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.149 seconds
+[2025-09-07T13:35:27.295+0000] {processor.py:161} INFO - Started process (PID=276) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:27.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:35:27.301+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:27.301+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:27.323+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:27.582+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:27.582+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:35:27.615+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:27.615+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:35:27.655+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.371 seconds
+[2025-09-07T13:35:58.137+0000] {processor.py:161} INFO - Started process (PID=317) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:58.176+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:35:58.180+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:58.180+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:58.202+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:35:58.262+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:58.261+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:35:58.294+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:35:58.294+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:35:58.374+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.245 seconds
+[2025-09-07T13:36:28.673+0000] {processor.py:161} INFO - Started process (PID=358) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:28.677+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:36:28.681+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:28.680+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:28.708+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:28.777+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:28.776+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:36:28.839+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:28.838+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:36:28.928+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.269 seconds
+[2025-09-07T13:36:57.515+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:57.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:36:57.521+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:57.520+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:57.539+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:36:57.610+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:57.609+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:36:57.638+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:36:57.637+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:36:57.665+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.159 seconds
+[2025-09-07T13:37:28.449+0000] {processor.py:161} INFO - Started process (PID=242) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:28.485+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:37:28.489+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:28.488+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:28.511+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:28.572+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:28.572+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:37:28.607+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:28.606+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:37:28.689+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.252 seconds
+[2025-09-07T13:37:58.844+0000] {processor.py:161} INFO - Started process (PID=300) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:58.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:37:58.885+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:58.885+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:58.902+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:37:58.958+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:58.957+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:37:58.997+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:37:58.996+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:37:59.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.241 seconds
+[2025-09-07T13:38:29.396+0000] {processor.py:161} INFO - Started process (PID=341) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:29.428+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:38:29.433+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:29.432+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:29.460+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:29.525+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:29.524+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:38:29.563+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:29.563+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:38:29.593+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.213 seconds
+[2025-09-07T13:38:59.841+0000] {processor.py:161} INFO - Started process (PID=382) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:59.844+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:38:59.847+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:59.846+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:59.869+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:38:59.925+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:59.924+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:38:59.961+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:38:59.961+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:38:59.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.165 seconds
+[2025-09-07T13:39:30.438+0000] {processor.py:161} INFO - Started process (PID=423) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:39:30.477+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:39:30.481+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:39:30.480+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:39:30.500+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:39:30.565+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:39:30.565+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:39:30.602+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:39:30.602+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:39:30.681+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.254 seconds
+[2025-09-07T13:40:01.169+0000] {processor.py:161} INFO - Started process (PID=470) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:01.204+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:40:01.205+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:01.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:01.214+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:01.248+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:01.248+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:40:01.271+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:01.270+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:40:01.342+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.183 seconds
+[2025-09-07T13:40:31.834+0000] {processor.py:161} INFO - Started process (PID=505) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:31.861+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:40:31.864+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:31.863+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:31.879+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:40:31.927+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:31.926+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:40:31.958+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:40:31.958+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:40:32.030+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.207 seconds
+[2025-09-07T13:41:02.836+0000] {processor.py:161} INFO - Started process (PID=548) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:02.874+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:41:02.876+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:02.876+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:02.885+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:02.915+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:02.914+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:41:02.936+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:02.936+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:41:03.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.172 seconds
+[2025-09-07T13:41:33.293+0000] {processor.py:161} INFO - Started process (PID=613) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:33.338+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:41:33.341+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:33.340+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:33.355+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:41:33.418+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:33.417+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:41:33.449+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:41:33.448+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:41:33.516+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.234 seconds
+[2025-09-07T13:42:03.911+0000] {processor.py:161} INFO - Started process (PID=655) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:03.957+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:42:03.962+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:03.961+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:03.979+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:04.035+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:04.034+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:42:04.080+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:04.079+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:42:04.158+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.262 seconds
+[2025-09-07T13:42:34.890+0000] {processor.py:161} INFO - Started process (PID=696) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:34.936+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:42:34.939+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:34.939+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:34.960+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:42:35.004+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:35.004+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:42:35.034+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:42:35.034+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:42:35.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.227 seconds
+[2025-09-07T13:43:05.772+0000] {processor.py:161} INFO - Started process (PID=737) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:05.820+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:43:05.823+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:05.823+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:05.836+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:05.889+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:05.888+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:43:05.928+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:05.927+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:43:06.004+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.241 seconds
+[2025-09-07T13:43:36.129+0000] {processor.py:161} INFO - Started process (PID=778) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:36.179+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:43:36.185+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:36.184+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:36.212+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:43:36.273+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:36.272+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:43:36.319+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:43:36.319+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:43:36.357+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.242 seconds
+[2025-09-07T13:44:06.748+0000] {processor.py:161} INFO - Started process (PID=825) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:06.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:44:06.777+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:06.776+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:06.797+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:06.850+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:06.849+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:44:06.880+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:06.880+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:44:06.955+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.217 seconds
+[2025-09-07T13:44:37.449+0000] {processor.py:161} INFO - Started process (PID=866) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:37.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:44:37.455+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:37.454+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:37.473+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:44:37.533+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:37.533+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:44:37.576+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:44:37.576+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:44:37.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.202 seconds
+[2025-09-07T13:45:08.163+0000] {processor.py:161} INFO - Started process (PID=907) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:08.211+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:45:08.215+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:08.214+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:08.232+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:08.290+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:08.290+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:45:08.330+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:08.330+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:45:08.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.256 seconds
+[2025-09-07T13:45:38.828+0000] {processor.py:161} INFO - Started process (PID=948) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:38.876+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:45:38.879+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:38.878+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:38.899+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:45:38.957+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:38.957+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:45:38.994+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:45:38.993+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:45:39.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.260 seconds
+[2025-09-07T13:46:09.570+0000] {processor.py:161} INFO - Started process (PID=989) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:09.571+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:46:09.575+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:09.574+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:09.595+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:09.657+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:09.656+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:46:09.693+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:09.692+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:46:09.773+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.215 seconds
+[2025-09-07T13:46:40.200+0000] {processor.py:161} INFO - Started process (PID=1030) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:40.249+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:46:40.252+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:40.251+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:40.273+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:46:40.345+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:40.344+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:46:40.317+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:46:40.316+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:46:40.384+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.276 seconds
+[2025-09-07T13:47:10.853+0000] {processor.py:161} INFO - Started process (PID=1071) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:10.865+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:47:10.869+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:10.868+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:10.891+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:10.952+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:10.951+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:47:10.991+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:10.990+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:47:11.025+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.182 seconds
+[2025-09-07T13:47:41.478+0000] {processor.py:161} INFO - Started process (PID=1112) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:41.489+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:47:41.492+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:41.491+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:41.507+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:47:41.561+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:41.561+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:47:41.596+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:47:41.596+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:47:41.671+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.202 seconds
+[2025-09-07T13:48:12.105+0000] {processor.py:161} INFO - Started process (PID=1153) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:12.152+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:48:12.156+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:12.155+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:12.183+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:12.262+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:12.262+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:48:12.297+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:12.297+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:48:12.370+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.280 seconds
+[2025-09-07T13:48:42.532+0000] {processor.py:161} INFO - Started process (PID=1194) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:42.579+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:48:42.582+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:42.582+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:42.604+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:48:42.660+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:42.660+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:48:42.698+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:48:42.697+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:48:42.730+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.208 seconds
+[2025-09-07T13:49:13.167+0000] {processor.py:161} INFO - Started process (PID=1235) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:13.217+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:49:13.221+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:13.220+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:13.242+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:13.297+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:13.297+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:49:13.333+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:13.333+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:49:13.408+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.255 seconds
+[2025-09-07T13:49:43.537+0000] {processor.py:161} INFO - Started process (PID=1276) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:43.579+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:49:43.583+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:43.583+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:43.608+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:49:43.676+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:43.676+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:49:43.720+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:49:43.720+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:49:43.807+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.281 seconds
+[2025-09-07T13:50:14.235+0000] {processor.py:161} INFO - Started process (PID=1317) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:14.282+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:50:14.286+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:14.285+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:14.307+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:14.378+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:14.378+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:50:14.422+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:14.422+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:50:14.503+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.278 seconds
+[2025-09-07T13:50:44.974+0000] {processor.py:161} INFO - Started process (PID=1358) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:45.023+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:50:45.027+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:45.027+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:45.051+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:50:45.117+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:45.117+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:50:45.164+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:50:45.163+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:50:45.250+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.286 seconds
+[2025-09-07T13:51:15.682+0000] {processor.py:161} INFO - Started process (PID=1399) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:15.731+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:51:15.734+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:15.734+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:15.758+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:15.826+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:15.826+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:51:15.869+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:15.869+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:51:15.943+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.273 seconds
+[2025-09-07T13:51:46.390+0000] {processor.py:161} INFO - Started process (PID=1440) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:46.437+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:51:46.440+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:46.440+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:46.460+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:51:46.524+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:46.523+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:51:46.566+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:51:46.565+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:51:46.648+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.271 seconds
+[2025-09-07T13:52:17.160+0000] {processor.py:161} INFO - Started process (PID=1482) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:17.208+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:52:17.211+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:17.211+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:17.232+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:17.300+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:17.299+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:52:17.342+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:17.342+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:52:17.377+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.229 seconds
+[2025-09-07T13:52:47.839+0000] {processor.py:161} INFO - Started process (PID=1523) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:47.888+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:52:47.891+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:47.891+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:47.907+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:52:47.969+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:47.969+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:52:48.007+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:52:48.007+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:52:48.052+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.225 seconds
+[2025-09-07T13:53:18.511+0000] {processor.py:161} INFO - Started process (PID=1564) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:18.542+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:53:18.546+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:18.546+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:18.567+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:18.642+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:18.641+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:53:18.693+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:18.693+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:53:18.779+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.282 seconds
+[2025-09-07T13:53:48.930+0000] {processor.py:161} INFO - Started process (PID=1605) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:48.931+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:53:48.934+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:48.933+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:48.953+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:53:49.023+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:49.022+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:53:49.062+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:53:49.062+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:53:49.091+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.173 seconds
+[2025-09-07T13:54:19.547+0000] {processor.py:161} INFO - Started process (PID=1647) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:19.568+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:54:19.572+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:19.572+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:19.592+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:19.662+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:19.661+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:54:19.703+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:19.702+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:54:19.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.261 seconds
+[2025-09-07T13:54:50.195+0000] {processor.py:161} INFO - Started process (PID=1688) to work on /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:50.197+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_with_postgres_operators.py for tasks to queue
+[2025-09-07T13:54:50.199+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:50.199+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:50.220+0000] {processor.py:840} INFO - DAG(s) 'dag_with_postgres_operators_03' retrieved from /opt/airflow/dags/dag_with_postgres_operators.py
+[2025-09-07T13:54:50.290+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:50.290+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-07T13:54:50.337+0000] {logging_mixin.py:188} INFO - [2025-09-07T13:54:50.336+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_with_postgres_operators_03 to 2025-08-23 00:00:00+00:00, run_after=2025-08-24 00:00:00+00:00
+[2025-09-07T13:54:50.418+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_with_postgres_operators.py took 0.233 seconds

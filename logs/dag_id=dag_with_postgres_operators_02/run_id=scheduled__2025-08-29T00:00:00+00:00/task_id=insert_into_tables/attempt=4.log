@@ -1,0 +1,49 @@
+[2025-08-30T16:17:14.044+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-30T16:17:14.078+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_with_postgres_operators_02.insert_into_tables scheduled__2025-08-29T00:00:00+00:00 [queued]>
+[2025-08-30T16:17:14.085+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_with_postgres_operators_02.insert_into_tables scheduled__2025-08-29T00:00:00+00:00 [queued]>
+[2025-08-30T16:17:14.085+0000] {taskinstance.py:2306} INFO - Starting attempt 4 of 8
+[2025-08-30T16:17:14.099+0000] {taskinstance.py:2330} INFO - Executing <Task(PostgresOperator): insert_into_tables> on 2025-08-29 00:00:00+00:00
+[2025-08-30T16:17:14.107+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=3197) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-30T16:17:14.108+0000] {standard_task_runner.py:64} INFO - Started process 3198 to run task
+[2025-08-30T16:17:14.107+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dag_with_postgres_operators_02', 'insert_into_tables', 'scheduled__2025-08-29T00:00:00+00:00', '--job-id', '57', '--raw', '--subdir', 'DAGS_FOLDER/dag_with_postgres_operators.py', '--cfg-path', '/tmp/tmplymbxlbm']
+[2025-08-30T16:17:14.108+0000] {standard_task_runner.py:91} INFO - Job 57: Subtask insert_into_tables
+[2025-08-30T16:17:14.161+0000] {task_command.py:426} INFO - Running <TaskInstance: dag_with_postgres_operators_02.insert_into_tables scheduled__2025-08-29T00:00:00+00:00 [running]> on host 5a21b11d20dd
+[2025-08-30T16:17:14.278+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='hao' AIRFLOW_CTX_DAG_ID='dag_with_postgres_operators_02' AIRFLOW_CTX_TASK_ID='insert_into_tables' AIRFLOW_CTX_EXECUTION_DATE='2025-08-29T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='4' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-08-29T00:00:00+00:00'
+[2025-08-30T16:17:14.279+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-30T16:17:14.297+0000] {sql.py:282} INFO - Executing: 
+            insert into dag_runs (dt, dag_id) values ('2025-08-29', 'dag_with_postgres_operators_02')
+        
+[2025-08-30T16:17:14.312+0000] {base.py:84} INFO - Using connection ID 'postgres_localhost' for task execution.
+[2025-08-30T16:17:14.324+0000] {base.py:84} INFO - Using connection ID 'postgres_localhost' for task execution.
+[2025-08-30T16:17:14.336+0000] {sql.py:495} INFO - Running statement: 
+            insert into dag_runs (dt, dag_id) values ('2025-08-29', 'dag_with_postgres_operators_02')
+        , parameters: None
+[2025-08-30T16:17:14.340+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-30T16:17:14.341+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/operators/sql.py", line 288, in execute
+    output = hook.run(
+             ^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 442, in run
+    self._run_command(cur, sql_statement, parameters)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 500, in _run_command
+    cur.execute(sql_statement)
+psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "dag_runs_pkey"
+DETAIL:  Key (dt, dag_id)=(2025-08-29, dag_with_postgres_operators_02) already exists.
+
+[2025-08-30T16:17:14.354+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=dag_with_postgres_operators_02, task_id=insert_into_tables, run_id=scheduled__2025-08-29T00:00:00+00:00, execution_date=20250829T000000, start_date=20250830T161714, end_date=20250830T161714
+[2025-08-30T16:17:14.365+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 57 for task insert_into_tables (duplicate key value violates unique constraint "dag_runs_pkey"
+DETAIL:  Key (dt, dag_id)=(2025-08-29, dag_with_postgres_operators_02) already exists.
+; 3198)
+[2025-08-30T16:17:14.402+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-08-30T16:17:14.421+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-08-30T16:17:14.423+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
